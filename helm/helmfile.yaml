@@ -174,6 +174,10 @@ releases:
   values:
   - values.yaml.gotmpl
 - name: flink-job-runner
+  # Retired 2026-12-15: nothing calls it since Factory Manager #526. Kept with
+  # installed: false so that the next apply for this app uninstalls the release
+  # (Deployment, Ingress, PVC, Service, ClusterRole and binding).
+  installed: false
   labels:
     order: second
     app: flink-job-runner
