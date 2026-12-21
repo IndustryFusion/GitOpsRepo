@@ -1,17 +1,6 @@
 # Third-party licenses of IndustryFusion GitOpsRepo
 
-The third-party software that [IndustryFusion GitOpsRepo](https://github.com/IndustryFusion/GitOpsRepo) uses or distributes, with its copyright notices and license texts.
+[IndustryFusion GitOpsRepo](https://github.com/IndustryFusion/GitOpsRepo) holds configuration: Helm charts, a helmfile and workflows. It contains no third-party code and no list of packages to install, so there is no generated list here. This file is maintained by hand.
 
-Not generated yet: the license scan (`.github/workflows/license-scan.yaml`) adds the list from FOSSA's report in a pull request. Change only the part between the two MANUAL markers by hand.
-
-<!-- MANUAL BEGIN: maintained by hand, kept by the generator -->
-
-## What this file covers
-
-The packages that the manifests and lock files of this repository name. The container images also contain the software of their base images: the software bill of materials (SBOM) of each image lists it, as an artifact of every nightly license scan.
-
-## Vendored Files
-
-No third-party files are known in this repository.
-
-<!-- MANUAL END -->
+- The scripts in `utils` import `kubernetes` (Apache-2.0) and `requests` (Apache-2.0). They are not part of this repository.
+- The charts name container images. Their licenses are listed in the repositories that build them.
